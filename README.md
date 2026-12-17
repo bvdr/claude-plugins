@@ -133,6 +133,7 @@ A collection of Claude Code skills for macOS productivity and Slack integration.
 | Send Slack Notification | `/bvdr:send-slack-notification` | Send rich Slack messages with Block Kit formatting (text, code blocks, headers, status updates) |
 | Gemini Evaluate | `/bvdr:evaluate` | Get a second opinion from Google's Gemini Pro (uses `gemini-pro-latest` alias) on Claude's last output |
 | Proof-Driven Development | `/bvdr:proof-driven-development` | Workflow for ambiguous, high-stakes tasks: assess → proof-tagged assumptions → testable goal → TDD plan → subagent build with two-stage review → live end-to-end proof → honest gap flags |
+| Powers of Five | `/bvdr:powers-of-five` | Explains a task, spec or topic in five zoom levels: from one or two sentences (Zoom 5) down to the complete, word-for-word sources (Zoom 1) |
 
 **Platform:** macOS | **Requires:** `jq`, `git` (optional for statusline)
 
